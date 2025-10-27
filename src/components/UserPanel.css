@@ -1,0 +1,390 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f3f6fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+
+.contenedor {
+  display: flex;
+  height: 100vh;
+}
+
+.menu-lateral {
+  width: 260px;
+  background: linear-gradient(180deg, #1d4e89, #2980b9);
+  color: #fff;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo-farmatec {
+  width: 90px;
+  height: 90px;
+  margin: 15px auto 25px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.4);
+}
+
+.menu-lateral h1 {
+  font-size: 1.4rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #f5f5f5;
+  letter-spacing: 1px;
+}
+
+.menu-lateral button {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 6px 0;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.menu-lateral button:hover {
+  background: #de4d0e;
+  transform: translateX(4px);
+}
+
+.contenido {
+  flex: 1;
+  padding: 25px 30px;
+  background: #f7faff;
+  overflow-y: auto;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.lista-imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.imagen {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.imagen:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+form {
+  background: linear-gradient(145deg, #f8d9e6, #f3eafc);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fefefe;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #327bc4;
+  box-shadow: 0 0 6px rgba(50, 123, 196, 0.4);
+}
+
+form button {
+  margin-top: 15px;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+form button:hover {
+  background: #1d6fa5;
+  transform: translateY(-2px);
+}
+
+.tarjetas-contenedor {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.tarjeta {
+  background: #eaf6ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta h3 {
+  color: #0056b3;
+}
+
+.contacto {
+  max-width: 700px;
+  margin: auto;
+  background: #f4f9ff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contacto h2 {
+  color: #0056b3;
+  border-bottom: 3px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+  }
+
+  .menu-lateral {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 10px;
+  }
+
+  .menu-lateral button {
+    flex: 1;
+    font-size: 14px;
+  }
+}
+
+.contenido {
+  position: relative;
+  background-image: url('C:\Users\brand\Videos\mi-app_con_sql\Nueva carpeta\mi-app\mi-app\src\components\fondo.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+}
+
+
+.contenido::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.75);
+  z-index: 0;
+}
+
+.contenido > * {
+  position: relative;
+  z-index: 1;
+}
+
+.producto-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn-carrito {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #1d4e89;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-carrito:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.carrito-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.mini-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.cantidad-input {
+  width: 50px;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn-eliminar {
+  background: #de4d0e;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-eliminar:hover {
+  background: #ff5c26;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.carrito-item span {
+  margin: 0 8px;
+}
+
+.carrito h4 {
+  margin-top: 15px;
+  color: #1d4e89;
+}
+
+.carrito h4 strong {
+  font-size: 1.1rem;
+}
+
+.notificacion {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #1d4e89;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  font-weight: bold;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+
+/* ====== Notificación (toast) ====== */
+.notificacion {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  background: #1d4e89;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  z-index: 1200;
+  font-weight: 600;
+}
+
+/* ====== Modal de pago ====== */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1300;
+}
+
+.modal-content {
+  width: 420px;
+  max-width: 95%;
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+/* Form inside modal */
+.form-pago label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-pago input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #1d4e89;
+  border: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-primary:disabled { opacity: 0.7; cursor: not-allowed; }
+
+.btn-secondary {
+  background: #f0f0f0;
+  border: none;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* small responsive tweak */
+@media (max-width: 480px) {
+  .modal-content { width: 92%; padding: 12px; }
+}
